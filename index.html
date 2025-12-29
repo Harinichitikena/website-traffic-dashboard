@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Traffic Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>Website Traffic Analytics Dashboard</h1>
+
+<div class="cards">
+    <div class="card">Total Visitors<br><span id="visitors"></span></div>
+    <div class="card">Page Views<br><span id="pageViews"></span></div>
+    <div class="card">Bounce Rate<br><span id="bounceRate"></span>%</div>
+</div>
+
+<div class="charts">
+    <canvas id="trafficChart"></canvas>
+    <canvas id="deviceChart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

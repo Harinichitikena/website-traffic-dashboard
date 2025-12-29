@@ -1,0 +1,18 @@
+{
+  "totalVisitors": 1250,
+  "pageViews": 3420,
+  "bounceRate": 42,
+  "dailyTraffic": [
+    {"day": "Mon", "visitors": 180},
+    {"day": "Tue", "visitors": 220},
+    {"day": "Wed", "visitors": 200},
+    {"day": "Thu", "visitors": 260},
+    {"day": "Fri", "visitors": 300},
+    {"day": "Sat", "visitors": 90}
+  ],
+  "devices": {
+    "Mobile": 720,
+    "Desktop": 430,
+    "Tablet": 100
+  }
+}
